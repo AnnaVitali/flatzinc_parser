@@ -24,3 +24,8 @@ pub mod primitive_literals;
 pub mod solve_items;
 pub mod statements;
 pub mod variables;
+pub mod constraints_exctractor;
+pub mod variable_extractor;
+mod solution_provider;
+mod solution_evaluator;
+
